@@ -1,11 +1,7 @@
-## ServerAPI：顺道儿服务架构设计
+## ServerAPI顺道儿服务架构设计  
 
-## 开发指南
+[ServerAPI顺道儿服务架构设计](https://github.com/carpaanddonkey/serverapi/wiki/ServerAPI顺道儿服务架构设计)
 
-1. 开发简介
-2. 设计原则
-3. 通用语言
+## 编码规范  
 
-## 编码规范
-
-1. Python编码规范
+Python编码规范
