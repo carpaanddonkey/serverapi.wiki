@@ -4,4 +4,4 @@
 
 ## 编码规范  
 
-Python编码规范
+[Python编码规范](https://github.com/carpaanddonkey/serverapi/wiki/Python编码规范)
