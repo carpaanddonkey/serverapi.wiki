@@ -64,7 +64,8 @@ dict ['key'] = list [index] #不要这样写
 dict['key'] = list[index] #要这样写
 ```
 - 始终在二元运算符前后放置且只放置一个空格：赋值(=)，比较(##, <, >, !=, <>, <=,>=, in, not in, is, is not)，布尔运算 (and, or, not)。 
-```python #不要这样写 x = 1 y = 2 long_variable = 3
+```python 
+#不要这样写 x = 1 y = 2 long_variable = 3
 #要这样写 x = 1 y = 2 long_variable = 3
 
  * 例外：不要在用于指定关键字参数或默认参数值的'='号周围使用空格：
@@ -146,13 +147,15 @@ def __get_button_name():
 ### 函数名
 - 函数名全小写，单词与单词之间用下划线链接，采用unix的c风格
 ### 特殊变量命名
-- 集合变量全部以负数形式命名： 
+- 集合变量全部以负数形式命名：
+```
 ```python 
 #不要这样写 name_list = [...] for name in name_list: ...
 #要这样写 names = [...] for name in names: ...
-
+```
 
  * dict的变量命名要采用x2y的形式，x是key的命名，而v是value的命名：
+```
 ```python
 #不要这样写
 name_age_dict = {...}
@@ -163,6 +166,7 @@ for name, age in name_age_dict.items():
 name2age = {...}
 for name, age in name2age.items():
   ...
+```
 
 ## 设计建议
 - 在检查前缀或后缀时避免对字符串进行切片。用startswith()和endswith()代替，因为它们是明确的并且错误更少。例如：
