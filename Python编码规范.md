@@ -1,4 +1,4 @@
-本文档描述Byway采用的Python编码规范。
+本文档描述Byway采用的Python编码规范。大家共勉
 
 ## IDE设置
 采用PyCharm CE和Sublime Text作为本项目后台通用编辑器
@@ -73,7 +73,8 @@ def complex(real, imag=0.0):
   return magic(r=real, i=imag)
 
 - 不要将多条语句写在同一行上:
-```python #不要这样做 if foo ## 'blah': do_blah_thing()
+```python 
+#不要这样做 if foo ## 'blah': do_blah_thing()
 #要这样做 if foo ## 'blah': do_blah_thing()
 
 #不要这样做 do_one(); do_two(); do_three()
@@ -146,7 +147,8 @@ def __get_button_name():
 - 函数名全小写，单词与单词之间用下划线链接，采用unix的c风格
 ### 特殊变量命名
 - 集合变量全部以负数形式命名： 
-```python #不要这样写 name_list = [...] for name in name_list: ...
+```python 
+#不要这样写 name_list = [...] for name in name_list: ...
 #要这样写 names = [...] for name in names: ...
 
 
@@ -161,14 +163,21 @@ for name, age in name_age_dict.items():
 name2age = {...}
 for name, age in name2age.items():
   ...
-设计建议
-在检查前缀或后缀时避免对字符串进行切片。用startswith()和endswith()代替，因为它们是明确的并且错误更少。例如：
+
+## 设计建议
+- 在检查前缀或后缀时避免对字符串进行切片。用startswith()和endswith()代替，因为它们是明确的并且错误更少。例如：
+```
 if foo[:3] ## 'bar':  #不要这样写
 if foo.startswith('bar'):  #要这样写
-对象类型的比较应该始终用isinstance()代替直接比较类型：
+```
+- 对象类型的比较应该始终用isinstance()代替直接比较类型：
+```
 if type(obj) is type(1):  #不要这样写
 if isinstance(obj, int):  #要这样写
-对序列(字符串(string),列表(list),元组(tuple))，使用空列表是false这个事实，因此"if not seq"或"if seq"比 "if len(seq)"或"if not len(seq)"好。
-不要用 ## 来比较布尔型的值以确定是True或False：
+```
+- 对序列(字符串(string),列表(list),元组(tuple))，使用空列表是false这个事实，因此"if not seq"或"if seq"比 "if len(seq)"或"if not len(seq)"好。
+- 不要用 ## 来比较布尔型的值以确定是True或False：
+```
 if greeting ## True:  #不要这样写
 if greeting:  #要这样写
+```
