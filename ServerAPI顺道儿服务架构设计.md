@@ -26,7 +26,7 @@ Django的好处不仅在于MVC结构，Django提供的一站式服务可以让�
 但是单纯的MVC已经不能够完美支撑顺道儿的业务需求。我们需要一个更加灵活，可用性高、扩展性强的架构。
 
 架构优化后：  
-1. 增加了Business层。Business层负责对model层进行包装：包括扩展model，提供和对应model相关的逻辑方法。view.py不直接调用model，通过business更加方便的构造数据。(暂行)  
+1. 增加了Business层。Business层负责对model层进行包装：包括扩展model，提供和对应model相关的逻辑方法。必要时view.py**可以**不直接调用model，通过business更加方便的构造数据。
 2. 增加test层。负责单元测试，和TDD的进行。  
 3. 扩展view.py。之前每个模块只有一个view.py，使之代码量过于繁多复杂。扩展后取消view.py，变成每个模块里有多个资源(比如member模块，包含member_views.py、member_browse_record.py、member_ship_info.py等每个.py对应一个资源)。这样也更加符合Restful风格  
 4. 增加中间件。  
@@ -61,4 +61,4 @@ serverapi
 4. 配置资源，添加api_get方法或api_post方法  
 5. 在urls.py中添加规则  
 6. 验证以上配置是否生效  
-7. 在bussiness层定义数据逻辑操作、在资源中进行调用相应操作，生成json数据并返回  
+7. 在bussiness层定义数据逻辑操作(可选)、在资源中进行调用相应操作，生成json数据并返回  
